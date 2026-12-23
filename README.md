@@ -89,4 +89,4 @@ The text evidence and cropped screenshots intentionally omit device MAC addresse
 
 ## Scope and limitations
 
-This is a guided, personal training project, not a professional penetration test. No exploitation or credential attacks were performed. Proposed remediations have not yet been implemented or retested. Setup troubleshooting and portfolio drafting were AI-assisted; the observed scans were run in the lab and the included evidence is a screenshot-based reconstruction rather than the original Nmap export.
+This project was conducted in an isolated cybersecurity training environment. The assessment focused on network reconnaissance, service identification, and vulnerability research. No exploitation was performed, and the recommended security improvements have not yet been implemented or retested.
