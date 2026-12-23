@@ -1,6 +1,6 @@
 # Cybersecurity Homelab — Network Security Assessment
 
-A hands-on beginner cybersecurity project covering virtual lab isolation, host connectivity, TCP port discovery, service identification, and initial vulnerability research.
+cybersecurity project covering virtual lab isolation, host connectivity, TCP port discovery, service identification, and initial vulnerability research.
 
 ## Project objective
 
