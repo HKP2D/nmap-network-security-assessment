@@ -64,17 +64,17 @@ These are cropped screenshots of the actual lab session, not generated illustrat
 
 ### Target network configuration
 
-![Metasploitable terminal showing the target's isolated private IP address](evidence/screenshots/target-network-address.png)
+![Metasploitable terminal showing the target's isolated private IP address](target-network-address.png)
 
 ### Nmap service-version scan
 
-![Kali terminal showing the completed Nmap service-version scan and 23 open TCP ports](evidence/screenshots/nmap-service-scan.png)
+![Kali terminal showing the completed Nmap service-version scan and 23 open TCP ports](nmap-service-scan.png)
 
 ## Deliverables
 
-- [Assessment report](reports/network-assessment.md) — findings, evidence, and prioritized remediation.
-- [Scan evidence](evidence/scan-summary.txt) — sanitized transcript reconstructed from observed terminal output.
-- [Service inventory](evidence/services.csv) — the twenty-three observed open TCP ports.
+- [Assessment report](network-assessment.md) — findings, evidence, and prioritized remediation.
+- [Scan evidence](scan-summary.txt) — sanitized transcript reconstructed from observed terminal output.
+- [Service inventory](services.csv) — the twenty-three observed open TCP ports.
 
 The text evidence and cropped screenshots intentionally omit device MAC addresses, personal desktop information, and host account details. The target address belongs to the isolated training network.
 
